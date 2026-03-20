@@ -1,0 +1,144 @@
+body {
+    background: #f5efe6;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+/* navbar */
+/* NAVBAR */
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: linear-gradient(90deg, #3e2723, #6d4c41);
+    color: white;
+}
+
+/* logo */
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* menu layout */
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* ปุ่มเมนู */
+.nav-btn {
+    padding: 8px 18px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: white;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+/* hover */
+.nav-btn:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+/* active (เหมือน Admin ในรูป) */
+.nav-btn.active {
+    background: #5d4037;
+    border-bottom: 3px solid #ffcc80;
+}
+
+/* logout */
+.logout {
+    margin-left: 10px;
+    padding: 8px 16px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background: #d32f2f;
+    color: white;
+    transition: 0.2s;
+}
+
+.logout:hover {
+    background: #b71c1c;
+}
+
+/* layout กลางจอ */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* card */
+.card {
+    width: 100%;
+    max-width: 500px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* title */
+.title {
+    margin-bottom: 20px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* input */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+/* button หลัก */
+button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    background: #5d4037;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #3e2723;
+}
+
+/* ปุ่มรอง */
+.secondary {
+    margin-top: 10px;
+    background: #a1887f;
+}
+
+/* list item */
+.item {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+/* status */
+.status {
+    color: #ff9800;
+    font-weight: bold;
+}
+
+.student-id {
+    font-size: 14px;
+    color: #6d4c41;
+    margin-bottom: 6px;
+}
